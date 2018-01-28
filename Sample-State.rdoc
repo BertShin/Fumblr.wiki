@@ -19,7 +19,7 @@
         user_id: 2,
         type: Photo
         title: Best image ever
-        content: This is an amazing Photo!
+        content: amazing_photo.jpg
       }
       35: {
         id: 35,
