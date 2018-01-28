@@ -1,1 +1,1 @@
-Planned wireframes
+![](https://github.com/BertShin/Sphera/blob/master/Fumblr%20Wireframes.png)
