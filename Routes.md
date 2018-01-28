@@ -18,7 +18,7 @@
 
 * `GET api/user/:user_id/post` :: Retrieve User Post (for FeedIndexItems)
 * `POST api/user/:user_id/post` :: Upload Post
-* `PATCH/PUT api/user/:user_id/post/:post_id` :: Edit/Update a post
+* `PATCH/PUT api/post/:post_id` :: Edit/Update a post
 
 ### User
 
