@@ -18,6 +18,7 @@
 
 * `GET api/user/:user_id/post` :: Retrieve User Post (for FeedIndexItems)
 * `POST api/user/:user_id/post` :: Upload Post
+* `PATCH/PUT api/user/:user_id/post/:post_id` :: Edit/Update a post
 
 ### User
 
@@ -27,5 +28,5 @@
 
 ### Real Time Sport Scores
 
-* `GET api/sport/:sport_id/score` :: Retrieve Score Information
-* `UPDATE api/sport/:sport_id/score` :: Update the score for the next day
+* `GET api/sport/` :: Retrieve Score Information
+* `PATCH/PUT api/sport/:sport_id` :: Update the score for the next day
