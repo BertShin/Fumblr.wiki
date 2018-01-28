@@ -1,6 +1,37 @@
-MVP List
-* Post form for various post types
-* Feed
-* Likes
-* Follows
-* BONUS: Reblog, User Show Page, Messages, Explore
+# MVP List
+
+## 1. Heroku Hosting (0.5 days)
+  * Live Site will be hosted on Heroku!
+
+
+## 2. User Authentication // Guest Login (2 days)
+  * Users will be able to Sign Up, Login, and be able to Demo
+
+
+## 3. Various Types of Posts (Text/Photo/Video/Quote/Link) (2 days)
+  * Ability to have different types of Posts and display that type on the feed.
+
+
+## 4. Searching Users // User Profiling (2 days)
+  * Users will be able to search for other users to follow
+  * Upon initial click on the search bar, drop down menu will feature "Recommended Guests"
+    * Upon typing anything, dropdown will turn into a dynamic search for other users.
+
+
+## 5. Feed // Likes on Posts (1.5 day)
+  * Logged in Users will be able to see their Feed of users they have followed
+  * Users can like these posts
+
+
+## 6. Real Time Scores (1 Day)
+  * First creating my own data, Will display a tabbed container featuring the
+  * scores for the day of the particular sport the user is tabbed into.
+    * Once the project is finished and live, will take advantage of an ESPN API (Free trial) for real-time scores
+
+
+## 7. Production README (0.5 days)
+
+
+
+## 8. BONUS: Re-Blog
+## 9. BONUS: Messages
