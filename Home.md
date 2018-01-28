@@ -1,9 +1,9 @@
-Welcome to the Fumblr wiki!
+Welcome to the Sphëra wiki!
   * A Social Media App for Sports News/Posts/Blogs with Real Time Scores of all your Favorite Sports that include a Ball!
 
-# Fümblr Proposal!
+# Sphëra Proposal!
 
-[Fumblr Heroku]() (no link to this yet)
+[Sphera Heroku]() (no link to this yet)
 
 * [MVP List](https://github.com/BertShin/Sphera/wiki/MVP-List)
 * [Database Schema](https://github.com/BertShin/Sphera/wiki/Database-Schema)
