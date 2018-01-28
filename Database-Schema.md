@@ -20,5 +20,6 @@
 | content         | string    | not null              |
 | type            | string    | not null, index       |
 | user_id         | integer   | not null, index       |
+| likes           | integer   |                       |
 | created_at      | datetime  | not null, index, unique|
 | undated_at      | datetime  | not null, index, unique|
