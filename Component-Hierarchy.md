@@ -2,7 +2,7 @@
 
 * Root
   * App
-    * Mainpage Route: path="/#/"
+    * Mainpage
       * SessionFormContainer
         * SessionForm
       * PostFormContainer
@@ -74,7 +74,9 @@
   * UserSearchContainer
     * UserSearch
     * RecommendedUsers
+      * State: users
   * Various Links (including Git/LinkedIn)
+    * Route: path="/#/dashboard"
 
 
 
