@@ -1,5 +1,5 @@
 Welcome to the Fümblr wiki!
-  * A Social Media App for Sports News/Posts/Blogs with Real Time Scores of all your Favorite Sports that include a Ball!
+  * A Social Media App for Sports News/Posts/Blogs with Real Time Scores of all your Favorite Sports
 
 # Fümblr Proposal!
 
