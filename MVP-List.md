@@ -1,6 +1,6 @@
 # MVP List
 
-* Fümblr: an app for viewing sports news, blogging/posts about sports while also having the ability to see live scores of major sports categories that include a ball (Basketball, Baseball, Football, Soccer, Tennis, Golf).
+* Fümblr: an app for viewing sports news, blogging/posts about sports while also having the ability to see live scores of major sports categories (Basketball, Baseball, Football, Soccer, Tennis, Golf, Hockey).
 * A social media website for amazing/funny sports memes/gifs along with anything else the particular user is interested in!
 
 ***
