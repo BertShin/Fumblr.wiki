@@ -2,7 +2,7 @@ Welcome to the Fumblr wiki!
 
 # Fümblr Proposal!
 
-[fumblr Heroku]() (no link to this yet)
+[Fumblr Heroku]() (no link to this yet)
 
 * [MVP List](https://github.com/BertShin/Fumblr/wiki/MVP-List)
 * [Database Schema](https://github.com/BertShin/Fumblr/wiki/Database-Schema)
