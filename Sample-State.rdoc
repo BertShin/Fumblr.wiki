@@ -17,16 +17,18 @@
       34: {
         id: 34,
         user_id: 2,
-        type: Photo
-        title: Best image ever
-        content: amazing_photo.jpg
+        type: Photo,
+        title: Best image ever,
+        content: amazing_photo.jpg,
+        likes: 10
       }
       35: {
         id: 35,
         user_id: 1,
-        type: Text
-        title: Best Title
-        content: This is the body of text
+        type: Text,
+        title: Best Title,
+        content: This is the body of text,
+        likes: 20
       }
     }
   }
