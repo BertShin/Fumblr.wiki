@@ -1,5 +1,10 @@
 # MVP List
 
+* Fumblr will a site for viewing sports news, blogging/posts about sports while also having the ability to see live scores of major sports categories (Basketball, Baseball, Football, Soccer, Tennis, Golf).
+* A social media website for amazing/funny sports memes/gifs along with anything else the particular user is interested in!
+
+***
+
 ## 1. Heroku Hosting (0.5 days)
   * Live Site will be hosted on Heroku!
 
@@ -8,8 +13,9 @@
   * Users will be able to Sign Up, Login, and be able to Demo
 
 
-## 3. Various Types of Posts (Text/Photo/Video/Quote/Link) (2 days)
+## 3. Various Types of Posts (2 days)
   * Ability to have different types of Posts and display that type on the feed.
+    * Text/Photo/Video/Quote/Link
 
 
 ## 4. Searching Users // User Profiling (2 days)
