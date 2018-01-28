@@ -1,1 +1,1 @@
-![](https://github.com/BertShin/Sphera/blob/master/Fumblr%20Wireframes.png)
+![](https://github.com/BertShin/Sphera/blob/master/Sphera%20Wireframes.png)
