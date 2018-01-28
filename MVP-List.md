@@ -30,8 +30,7 @@
 
 
 ## 6. Real Time Scores (1 Day)
-  * First creating my own data, Will display a tabbed container featuring the
-  * scores for the day of the particular sport the user is tabbed into.
+  * First creating my own data, display a container with tabs (for each sport) featuring the scores for the day of the particular sport the user is tabbed into.
     * Once the project is finished and live, will take advantage of an ESPN API (Free trial) for real-time scores
 
 
