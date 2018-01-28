@@ -18,15 +18,15 @@
         id: 34,
         user_id: 2,
         type: Photo
-        content: some_image.jpg
-        body: This is an amazing Photo!
+        title: Best image ever
+        content: This is an amazing Photo!
       }
       35: {
         id: 35,
         user_id: 1,
         type: Text
-        content: This is a Title
-        body: this is the body of my post
+        title: Best Title
+        content: This is the body of text
       }
     }
   }
