@@ -32,12 +32,13 @@
 
 ## UserFollows
 
-| Column          | type      |    details              |
-| -------------   |:---------:| -----------------------:|
-| followed_user   | integer   | not null, primary key   |
-| following_users | integer   | not null, index         |
-| created_at      | datetime  | not null, index, unique |
-| undated_at      | datetime  | not null, index, unique |
+| Column            | type      |    details              |
+|:-----------------:|:---------:| -----------------------:|
+| id                | integer   | not null, primary key   |
+| followed_user_id  | integer   | not null, index         |
+| following_user_id | integer   | not null, index         |
+| created_at        | datetime  | not null, index, unique |
+| undated_at        | datetime  | not null, index, unique |
 
 *** 
 
@@ -48,6 +49,5 @@
 | id            | integer   | not null, primary key   |
 | user_id       | integer   | not null, index, unique |
 | post_id       | integer   | not null                |
-| likes         | integer   | not null, index, unique |
 | created_at    | datetime  | not null, index, unique |
 | undated_at    | datetime  | not null, index, unique |
