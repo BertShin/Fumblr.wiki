@@ -12,6 +12,8 @@
 | created_at      | datetime  | not null, index, unique |
 | undated_at      | datetime  | not null, index, unique |
 
+###
+
 ## Posts
 | Column          | type      | details               |
 | -------------   |:---------:| ---------------------:|
@@ -23,3 +25,16 @@
 | likes           | integer   |                       |
 | created_at      | datetime  | not null, index, unique|
 | undated_at      | datetime  | not null, index, unique|
+
+###
+##
+
+| Column          | type      |    details              |
+| -------------   |:---------:| -----------------------:|
+| id              | integer   | not null, primary key   |
+| username        | string    | not null, index, unique |
+| password_digest | string    | not null                |
+| email           | string    | not null, index, unique |
+| session_token   | string    | not null, index, unique |
+| created_at      | datetime  | not null, index, unique |
+| undated_at      | datetime  | not null, index, unique |
