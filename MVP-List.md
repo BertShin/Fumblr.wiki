@@ -15,7 +15,7 @@
 
 ## 3. Various Types of Posts (2 days)
   * Ability to have different types of Posts and display that type on the feed.
-    * Text/Photo/Video/Quote/Link
+    * Text/Photo/Gif/Quote/Link
 
 
 ## 4. Searching Users // User Profiling (2 days)
