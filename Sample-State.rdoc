@@ -19,7 +19,8 @@
         user_id: 2,
         type: Photo,
         title: Best image ever,
-        content: amazing_photo.jpg,
+        description: "This is a long text description about my image :)",
+        image_url: "best_image.jpg"
         likes: 10
       }
       35: {
@@ -27,7 +28,8 @@
         user_id: 1,
         type: Text,
         title: Best Title,
-        content: This is the body of text,
+        description: "Isn't fumblr the best sports blogging/news site ever",
+        image_url: "fumblr_is_best.jpg"
         likes: 20
       }
     }
