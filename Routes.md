@@ -24,7 +24,7 @@
 
 * `GET api/user/:user_id` :: Retrieve User Information // Use this for Search too.
 * `POST api/user/:user_id` :: Create New User
-* `DELETE api/user/:user_id` :: Delete User :(
+* `PATCH api/user/:user_id` :: Edit/Update User Information
 
 ### Real Time Sport Scores
 
