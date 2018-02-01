@@ -13,10 +13,11 @@
       * UserProfileContainer
         * UserProfile
       * RealTimeScoreContainer
-      * NavBar
-        * SearchContainer
-          * RecommendedUsers
-          * PostSearch/UserSearch(dynamic search)
+      * NavBarContainter
+        * NavBar
+          * SearchContainer
+            * RecommendedUsers
+            * PostSearch/UserSearch(dynamic search)
         * Various Links // LinkedIn/GitHub
 
 ***
