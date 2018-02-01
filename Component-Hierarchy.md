@@ -14,9 +14,9 @@
         * UserProfile
       * RealTimeScoreContainer
       * NavBar
-        * UserSearchContainer
+        * SearchContainer
           * RecommendedUsers
-          * UserSearch(dynamic search)
+          * PostSearch/UserSearch(dynamic search)
         * Various Links // LinkedIn/GitHub
 
 ***
@@ -70,11 +70,12 @@
 
 # NavBar
 
-* NavBar
-  * UserSearchContainer
-    * UserSearch
-    * RecommendedUsers
-      * State: users
+* NavBarContainer
+  * NavBar
+    * SearchContainer
+      * UserSearch/PostSearch
+      * RecommendedUsers
+        * State: users, posts
   * Various Links (including Git/LinkedIn)
     * Route: path="/#/dashboard"
 
