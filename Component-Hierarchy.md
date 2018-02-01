@@ -13,7 +13,7 @@
       * UserProfileContainer
         * UserProfile
       * RealTimeScoreContainer
-      * NavBarContainter
+      * NavBarContainer
         * NavBar
           * SearchContainer
             * RecommendedUsers
