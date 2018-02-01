@@ -18,7 +18,8 @@
     * Text/Photo/Gif/Quote/Link
 
 
-## 4. Searching Users // User Profiling (2 days)
+## 4. NavBar // Searching Users // User Profiling (2 days)
+  * Fixed NavBar with Links and SearchContainer
   * Users will be able to search for other users to follow
   * Upon initial click on the search bar, drop down menu will feature "Recommended Guests"
     * Upon typing anything, dropdown will turn into a dynamic search for other users.
