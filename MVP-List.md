@@ -25,9 +25,8 @@
     * Upon typing anything, dropdown will turn into a dynamic search for other users.
 
 
-## 5. Feed // Likes on Posts (1.5 day)
-  * Logged in Users will be able to see their Feed of users they have followed
-  * Users can like these posts
+## 5. Feed (1.5 day)
+  * Logged in Users will be able to see their Feed of users
 
 
 ## 6. Real Time Scores (1 Day)
@@ -38,6 +37,6 @@
 ## 7. Production README (0.5 days)
 
 
-
-## 8. BONUS: Re-Blog
-## 9. BONUS: Messages
+## 8. BONUS: Likes
+## 9. BONUS: Re-Blog
+## 10. BONUS: Messages
