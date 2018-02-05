@@ -26,7 +26,7 @@
 
 
 ## 5. Feed (1.5 day)
-  * Logged in Users will be able to see their Feed of users
+  * Logged in Users will be able to see their Feed
 
 
 ## 6. Real Time Scores (1 Day)
