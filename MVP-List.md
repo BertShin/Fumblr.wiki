@@ -18,25 +18,28 @@
     * Text/Photo/Gif/Quote/Link
 
 
-## 4. NavBar // Searching Users // User Profiling (2 days)
-  * Fixed NavBar with Links and SearchContainer
+## 4. NavBar // SearchContainer (2 days)
+  * Fixed NavBar with Links
   * Users will be able to search for other users to follow
   * Upon initial click on the search bar, drop down menu will feature "Recommended Guests"
     * Upon typing anything, dropdown will turn into a dynamic search for other users.
 
+## 5. User Profiling (1 day)
+  * Implement User Show page, allowing users to choose a profile img
 
-## 5. Feed (1.5 day)
+
+## 6. Feed (1.5 day)
   * Logged in Users will be able to see their Feed
 
 
-## 6. Real Time Scores (1 Day)
+## 7. Real Time Scores (1 Day)
   * First creating my own data, display a container with tabs (for each sport) featuring the scores for the day of the particular sport the user is tabbed into.
     * Once the project is finished and live, will take advantage of an ESPN API (Free trial) for real-time scores
 
 
-## 7. Production README (0.5 days)
+## 8. Production README (0.5 days)
 
 
-## 8. BONUS: Likes
-## 9. BONUS: Re-Blog
-## 10. BONUS: Messages
+## 9. BONUS: Likes
+## 10. BONUS: Re-Blog
+## 11. BONUS: Messages
