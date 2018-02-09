@@ -25,7 +25,7 @@
     * Upon typing anything, dropdown will turn into a dynamic search for other users.
 
 ## 5. User Profiling (1 day)
-  * Implement User Show page, allowing users to choose a profile img
+  * Implement User Show page
 
 
 ## 6. Feed (1.5 day)
