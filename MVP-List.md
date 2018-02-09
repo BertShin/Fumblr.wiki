@@ -39,7 +39,7 @@
 
 ## 8. Production README (0.5 days)
 
-
-## 9. BONUS: Likes
-## 10. BONUS: Re-Blog
-## 11. BONUS: Messages
+***
+### 9. BONUS: Likes
+### 10. BONUS: Re-Blog
+### 11. BONUS: Messages
